@@ -21,8 +21,11 @@
  * Follow-up: can you do better than O(n^2) time?
  *
  * Approach: (write one sentence here once solved)
- * Time:  O(?)
- * Space: O(?)
+ * Loop through the array max n times, with O(1) lookup of the hash. O(n) * O(1)
+ * Looping through each the array for each n would mean O(n^2).
+ * Worst case you store n values so space is O(n).
+ * Time:  O(n)
+ * Space: O(n)
  */
 
 export function twoSum(nums: number[], target: number): number[] {
