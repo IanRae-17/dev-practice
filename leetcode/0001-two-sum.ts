@@ -20,7 +20,9 @@
  *
  * Follow-up: can you do better than O(n^2) time?
  *
- * Approach: (write one sentence here once solved)
+ * Approach: My approach was do get the difference a number would be looking for and have a way to check if its in the array.
+ * I knew looping through for each value would be the O(n^2) complexity so we needed a way for O(1) lookup throughout the single loop ie hash map.
+ *
  * Loop through the array max n times, with O(1) lookup of the hash. O(n) * O(1)
  * Looping through each the array for each n would mean O(n^2).
  * Worst case you store n values so space is O(n).
