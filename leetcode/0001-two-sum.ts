@@ -42,15 +42,14 @@ export function twoSum(nums: number[], target: number): number[] {
 
     if (differenceIdx !== undefined) {
       return [i, differenceIdx];
-    } else {
-      visitedNumbers.set(num, i);
     }
+    visitedNumbers.set(num, i);
 
     /*
     Could instead do
     if(visitedNumbers.has(difference)) {
       return [visitedNumbers.get(difference)!, i]; // But this is considered bad practice because it ignores errors which could become an issue in the future
-    }
+    }s
     
     */
   }
