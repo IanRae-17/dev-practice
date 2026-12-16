@@ -31,7 +31,6 @@
  */
 
 export function twoSum(nums: number[], target: number): number[] {
-  // your solution here
   const visitedNumbers = new Map<number, number>();
 
   for (let i = 0; i < nums.length; i++) {
