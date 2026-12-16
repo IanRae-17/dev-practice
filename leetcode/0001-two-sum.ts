@@ -36,7 +36,7 @@ export function twoSum(nums: number[], target: number): number[] {
   for (let i = 0; i < nums.length; i++) {
     const num = nums[i];
 
-    let difference: number = target - num;
+    const difference = target - num;
 
     const differenceIdx = visitedNumbers.get(difference);
 
