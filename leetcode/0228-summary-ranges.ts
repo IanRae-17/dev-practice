@@ -17,6 +17,11 @@
  *   0 <= nums.length <= 20
  *   -2^31 <= nums[i] <= 2^31 - 1
  *   All values are unique and sorted in ascending order.
+ *
+ *
+ * Loop throught the array once.
+ * Time:  O(n)
+ * Space: O(n)
  */
 
 function formatRange(start: number, end: number): string {
