@@ -22,7 +22,7 @@
  * This means different characters can share the same halves, which gives a false true.
  * This is fixed by looping w/ for(const ch of s) instead.
  *
- * Approach: Count the number of instances a letter appears in a string. If the two counts match they are anagrams.
+ * Approach: Count the number of instances a letter appears in a string. Build a frequency map for each string then compare.
  * Time:  O(n) => Two loops length of the string & length of unique chars.
  * Space: O(1) => More accurately O(k) where k is the size of the alphabet, 26, k grows when Unicode is added.
  */
