@@ -15,10 +15,10 @@
  *   -10^9 <= nums[i] <= 10^9
  *
  * Follow-up: can you solve it in O(1) extra space? What does that cost you in time?
- * To not use a data strucure with O(1) lookup we would want to sort the array with a time complexity of O(n log n)
+ * To not use a data structure with O(1) lookup we would want to sort the array with a time complexity of O(n log n)
  * & then do a pass to verify no dupes by checking neighbors which is + O(n), so O(n log n)
  *
- * Approach: Add seen numbers in a set, allowing for O(1) lookup through the loop, return true as soon as a number is already in the set. Wawit
+ * Approach: Add seen numbers in a set, allowing for O(1) lookup through the loop, return true as soon as a number is already in the set.
  * Time:  O(n)
  * Space: O(n)
  */
