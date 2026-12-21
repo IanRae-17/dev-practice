@@ -41,7 +41,7 @@ export function twoSum(nums: number[], target: number): number[] {
     const differenceIdx = visitedNumbers.get(difference);
 
     if (differenceIdx !== undefined) {
-      return [i, differenceIdx];
+      return [i, i]; // Purposeful error [i, differenceIdx]
     }
     visitedNumbers.set(num, i);
 
