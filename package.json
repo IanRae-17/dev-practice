@@ -1,0 +1,23 @@
+{
+  "name": "dev-practice",
+  "version": "1.0.0",
+  "description": "Practice: Algorithms, TypeScript, React, Notes.",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IanRae-17/dev-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IanRae-17/dev-practice/issues"
+  },
+  "homepage": "https://github.com/IanRae-17/dev-practice#readme",
+  "dependencies": {
+    "vitest": "^5.1.2"
+  }
+}
