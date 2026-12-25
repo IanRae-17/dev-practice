@@ -26,9 +26,14 @@ export function throttle(fn, delay = 300) {
 }
 
 /* 
-    The problem. Fetch request is triggering too often, could be malicious or an active event listener / state change.
+    The problem. a function is triggered more often than we ant it to run causing wasted work or requests.
 
     The solutions.
-        - Debounce: Delays execution until a specified time has passed since the function call.
-        - Throttle: Reject requests until a specified time has passed. 
+    Debounce: wait until calls stop for 'delay' ms, then run the latest call.
+        - Each new call resets the timer.
+        - Use when only the final value matter, ie search input, autosave. 
+    Throttle: run immediately, then ignore calls until 'delay' ms have passed.
+        - Use when you want regular updates during activity, scroll, mousemove.
+        
+    Continuous calls: debounce never fires until they stop; throttle keeps firing.
 */
