@@ -7,8 +7,6 @@ PTP Map is a real-time peer-to-peer collaborative map annotation tool built with
 **Key Features**
 
 - Zero-server architecture using WebRTC peer-to-peer connections
-- Real-time collaborative editing with sub-100ms latency
-- 90-95% reduction in network traffic through intelligent debouncing
 - Complete type safety with TypeScript strict mode
 - Modern react patters with hooks, custom hooks, and compound components
 
@@ -57,9 +55,7 @@ Peer Broadcasts Message
         ↓
 PeerService Receives Data
         ↓
-Message Handler in usePeerConnection
-        ↓
-Validate Message Type
+Message Handler in useRoomSync
         ↓
 Apply Remote Action to Store
         ↓
@@ -77,7 +73,8 @@ type MessageType =
   | "ACTION" // Individual state changes
   | "PEER_INFO" // Peer Metadata updates
   | "PEER_COUNT" // User count updates
-  | "ROOM_ENDED" // Host disconnection
+  | "PEER_LIST_SYNC" // To Do
+  | "CURSOR_MOVE" // To Do
   | "PING"
   | "PONG"; // Connection health checks
 ```
